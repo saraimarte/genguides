@@ -1,0 +1,34 @@
+---
+import Main from '@layouts/MainLayout.astro';
+const pathHome =  './';
+
+const folderPath1 = "../../toolbox";
+const folderPath2 = "../../rankings";
+const folderPath3 = "../../ratings";
+
+---
+
+<!--newPath -->
+
+<Main  folderPath1= {folderPath1} folderPath2 = {folderPath2} folderPath3 = {folderPath3} pathHome = {pathHome}>
+blah blah blah 
+
+</Main>
+
+<style>
+    .title{
+        font-weight: 600;
+	    font-size:1.5em;			
+    }
+
+    ul{
+        margin:0px 20px;
+    }
+
+    li{
+        margin-bottom:5px;
+    }
+    a{
+        color:black;
+    }
+</style>
